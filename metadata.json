@@ -1,0 +1,6 @@
+{
+  "name": "Nisha Rawani",
+  "description": "Timed test series app for Nisha Rawani coaching with student, teacher, and parent dashboards, date-locked exams, per-student passwords, shuffled options, and report card export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

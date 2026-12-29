@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Nisha Rawani</string>
+    <string name="coaching_name">Nisha Rawani</string>
+    <string name="coaching_tagline">Excellence in Test Series &amp; Mentorship</string>
+    <string name="coaching_brand_full">Nisha Rawani Coaching</string>
+    <string name="role_student">Student</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="role_parent">Parent / Family</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_logout">Logout</string>
+    <string name="btn_start_exam">Start Exam</string>
+    <string name="btn_submit_exam">Submit Exam</string>
+    <string name="btn_export_pdf">Export PDF Report</string>
+    <string name="btn_export_csv">Export CSV Report</string>
+    <string name="locked_label">Date-Locked</string>
+    <string name="unlocked_label">Unlocked</string>
+    <string name="completed_label">Completed</string>
+    <string name="shuffled_notice">Options are shuffled uniquely per student to prevent cheating.</string>
+    <string name="empty_tests_msg">No tests scheduled yet. Check back soon.</string>
+    <string name="empty_results_msg">No exam attempts recorded yet.</string>
+    <string name="empty_students_msg">No students enrolled yet. Tap + to add a student.</string>
+</resources>
